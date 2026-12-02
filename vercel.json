@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/(.*)", "destination": "https://kleopatra-ink.vercel.app/$1" }
+  ]
+}
